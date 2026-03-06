@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+groq
+pymupdf
+langchain-text-splitters
+langchain-huggingface
+chromadb
+sentence-transformers
